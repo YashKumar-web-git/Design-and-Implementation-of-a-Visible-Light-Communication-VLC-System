@@ -1,0 +1,2 @@
+# Design-and-Implementation-of-a-Visible-Light-Communication-VLC-System
+Designed and engineered a working prototype of a Light Fidelity (Li-Fi) communication system using an Arduino Uno to transmit data wirelessly via visible light. Developed custom transmitter and receiver circuits from scratch, achieving secure, line-of-sight data transfer as a high-security alternative to traditional Radio Frequency (RF) networks.
